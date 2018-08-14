@@ -1,2 +1,1 @@
-Welcome to the COS301-Capstone wiki!
-I wonder what we can use this for? 🤔
+So what we've established is nobody uses this WIKI
